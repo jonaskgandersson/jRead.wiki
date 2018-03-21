@@ -1,3 +1,10 @@
+# jRead
+C JSON Reader
+
+Credit to [Tony Wilk](https://www.codeproject.com/Members/tonywilk)
+
+Orginal publish [jRead-an-in-place-JSON-element-reader](https://www.codeproject.com/Articles/885389/jRead-an-in-place-JSON-element-reader)
+ 
 ## Introduction
 jRead is a simple in-place JSON element reader, it maintains the input JSON as unaltered text and allows queries to be made on it directly. Written in C, jRead is small, fast and does not allocate any memory - making it an ideal choice for embedded applications or those cases where all you want is to read a few values from a chunk of JSON without having to learn a large API and have your program generate lots of interlinked structures to represent the JSON.
 
@@ -9,6 +16,8 @@ jRead( pJsonText, pQueryString, pOutputStruct );
 If you are really adventurous, there are two more functions and a few optional 'helper functions'.
 
 ## Background
+This is a companione set of functions to "jWrite-a-really-simple-JSON-writer-in-C" [jWrite](https://github.com/jonaskgandersson/jWrite).
+
 In many cases, handling JSON in C or C++ is a real pain. I've looked at several C++ JSON parsers and they all have a learning curve and have to use structures or classes to represent nodes of the JSON.
 
 Furthermore, exclamations like "All I want is a few values out of this load of JSON!", "How the ???? do I use this API for such a simple job ?", "I don't care about writing a JSON reply - that's the EASY bit !" and "my embedded target isn't made of memory!" are all reasons why I ended up writing jRead.
