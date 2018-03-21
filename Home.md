@@ -18,7 +18,7 @@ The code is written in pure C, it's all in jRead.c and jRead.h, it has no depend
 
 It does not so much parse the JSON as traverse it - looking for the element you are interested in, It can be used to extract terminal values (strings, numbers, etc.) as well as whole objects or arrays. It makes it easy to read JSON and put the values into native C variables, arrays or structures according to your application.
 
-The code also comes with main.c which contains a whole bunch of examples and runs as a command-line utility to query JSON files. Project files are included for Visual Studio 10 and a command-line .exe for Windows.
+The code also comes with main.c which contains a whole bunch of examples and runs as a command-line utility to query JSON files.
 
 Examples of What jRead Does
 Assume we have a simple JSON string we have read into some buffer pJson like:
