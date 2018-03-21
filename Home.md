@@ -170,7 +170,7 @@ Although, strictly speaking, 'to parse' means to resolve some input into its com
 
 For an application to make use of any JSON data, that data must end up as some native data type (or structure/object). A parser does not usually do this, the parsed JSON ends up in a data structure which is accessed by functions or methods forming an API whereas the intention for jRead is to directly fill some application-specific data structures.
 
-
+![JSON_Parse_vs_jRead.png](https://github.com/jonaskgandersson/jRead/blob/master/doc/JSON_Parse_vs_jRead.png)
 
 The example here is to read integer values ("Users") from a JSON array of objects into a C integer array.
 
@@ -247,9 +247,6 @@ Remember that in C (or C++) the structure defined in a JSON file does not map to
 The last winning point for jRead is its simplicity: it just compiles and runs, you don't have to learn some API or figure out how to traverse a bunch of class objects after you've called yetAnotherParser::Parse().
 
 If you have to deal with a lot of JSON and don't want to translate the data into some application storage of your own but want to continually access values, then jRead is at a disadvantage when it has to traverse the source every time. If you want to read/modify/write an amount of JSON, then a parser would be a better bet.
-
-## Arduino Version
-The same version of jRead has been 'ported' for use with Arduino. The source is a .cpp file and has some minor modifications to be compatible with the Arduino IDE. The demo sketch is completely self-contained and will run on an Arduino UNO. The results of a number of example queries are printed to the Serial Monitor. 
 
 ## Conclusion
 Hope this is of some use to people, it's free to use, copy, rewrite or whatever. Have a look at the code, there's lots of comment, information and examples.
