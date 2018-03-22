@@ -75,7 +75,7 @@ would return:
 ```c
 result.dataType= JREAD_ARRAY
 result.elements= 4
-result.byteLen=  46
+result.byteLen=  48
 result.pValue -> [ "zero", 1, {"description":"element 2"}, null ]
 ```
 and stringing query elements lets us retrieve the value in the enclosed object like this:
